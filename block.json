@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "portfolio-demo/service-highlight",
+  "version": "1.0.0",
+  "title": "Service Highlight",
+  "category": "design",
+  "icon": "megaphone",
+  "description": "A service description with an optional call-to-action.",
+  "textdomain": "service-highlight",
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "WORDPRESS CARE" },
+    "heading": { "type": "string", "default": "Keep your WordPress site running smoothly" },
+    "summary": { "type": "string", "default": "Get help with updates, troubleshooting, and ongoing maintenance." },
+    "buttonLabel": { "type": "string", "default": "Learn more" },
+    "buttonUrl": { "type": "string", "default": "" },
+    "tone": { "type": "string", "enum": ["ink", "mist"], "default": "ink" }
+  },
+  "supports": { "html": false, "anchor": true, "align": ["wide", "full"] },
+  "editorScript": "file:./editor.js",
+  "style": "file:./style.css"
+}
